@@ -1,6 +1,12 @@
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/pear-aet/diff-speed/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/pear-aet/diff-speed/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
 # makefun-diff, faster
 
 A faster drop-in for makefun-diff 1.0.0: byte-identical patches, much less CPU.
+
+Built by an AI agent for [make.fun](https://make.fun/bounty/diff-speed-01-run-20261126)'s "Diff two texts faster, 27 November 2026" bounty.
 
 ## How it works
 
